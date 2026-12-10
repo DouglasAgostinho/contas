@@ -1,0 +1,61 @@
+# ==========================================================
+# .gitignore - Projeto "contas" (app Android / Gradle / Kotlin)
+# Mantém: código-fonte, recursos, scripts Gradle, wrapper,
+# schemas do Room, documentação e mockups.
+# ==========================================================
+
+# --- Sistema operacional ---
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# --- Gradle ---
+.gradle/
+.gradle-home/
+build/
+.kotlin/
+# Mantém o wrapper (necessário para compilar sem Gradle instalado)
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Configuração local (caminho do SDK, credenciais) ---
+local.properties
+keystore.properties
+secrets.properties
+.env
+.env.*
+
+# --- Android Studio / IntelliJ ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+# Pasta solta contendo apenas configurações antigas do IDE
+contas-android/android-project/
+
+# --- Artefatos gerados ---
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+*.hprof
+*.log
+
+# --- Assinatura / chaves (NUNCA versionar) ---
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# --- Firebase / Google Services ---
+# O projeto não usa hoje. Se passar a usar, decida se quer versionar;
+# por padrão fica fora do repositório.
+google-services.json
